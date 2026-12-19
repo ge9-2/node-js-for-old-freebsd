@@ -1,5 +1,5 @@
 # Node.js binary for old FreeBSD
-see release
+For FreeBSD >= 10.3
 # Build
 Currently, binaries are built manually with commandline like this:
 ```
